@@ -1,7 +1,7 @@
 In this CTF challenge, a file 'base32000.zip' is provided. Once decompressed,
 we get a large text file with no line terminators:
 
-`
+<code>
 # ls -al
 total 21944
 drwxr-xr-x 2 user user     4096 Jan 13 09:44 .
@@ -14,15 +14,15 @@ Archive:  base32000.zip
 #
 # file msg.txt 
 msg.txt: ASCII text, with very long lines, with no line terminators
-`
+</code>
 
 Using 'base64' we try to decode the file and see that we get a smaller file. Following
 with some manual iterations we get smaller and smaller files, so in the end we automate
 the process using an ad-hoc shell script 'base64_recursive_decoder.sh'.
 
 Testing for 100 iterations we conclude that the flag was recursively encoded in base64, 50 times:
-`
+<code>
 # base64_recursive_decoder.sh 100 3DS
 3DS{B453_64_L00p_50}
 
-Cadena encontrada en la Iteracion 50`
+Cadena encontrada en la Iteracion 50</code>

@@ -28,3 +28,14 @@ Due to the fact that the new raw file is very large, depending on the amount of 
 Then we can load each piece separately in baudline, choosing a sample rate of 44100 Hz and 2 channels.  The waterfall of the signal is displayed and we can see the spectrum of the song up to around 11 kHz and a very intense frequency component around 15 kHz. Adjusting the zoom control to the minimum we can see that there is a hidden message in the waterfall spectrum around this frequency:
 
 ![](https://github.com/g4ngli0s/pictures/blob/master/3DSCTF_alienaudio_Waterfall_CH1.png)
+
+
+Note: other useful tool to perform this analysis in Windows environmets is 'Sonic Visualiser':
+
+http://sonicvisualiser.org/
+
+Load the file and select: Layer--- Add spectrogram --- all channels mixed
+
+Resulting flag:
+
+    3DS{1_HOp3_Th4t_y0u_h4v3_mut3d_th3_aud10}

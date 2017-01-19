@@ -30,7 +30,7 @@ Then we can load each piece separately in baudline, choosing a sample rate of 44
 ![](https://github.com/g4ngli0s/pictures/blob/master/3DSCTF_alienaudio_Waterfall_CH1.png)
 
 
-Note: other useful tool to perform this analysis in Windows environmets is 'Sonic Visualiser':
+Note: other useful tool to perform this analysis in Windows environments is 'Sonic Visualiser':
 
 http://sonicvisualiser.org/
 

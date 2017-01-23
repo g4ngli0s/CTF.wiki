@@ -37,14 +37,14 @@ The contents of the file are:
 
 Translation: You are not accesing from https://linuxerofurioso.files.wordpress.com/2015/10/haiku-logo.png.
 
-Haiku is a Linux distro which includes its own browser called 'WebPositive'. We perform a google search for the User Agent of this browser and include it in the header of our request:
+Haiku is a Linux distro which includes its own browser called 'WebPositive'. We perform a google search for the User Agent of this browser and we include it in the header of our request:
 
 
-  # wget --user-agent="Mozilla/5.0 (compatible; U; InfiNet 0.1; Haiku) AppleWebKit/528+ (KHTML, like Gecko) WebPositive/528+ Safari/528+" http://retos.ciberseg.uah.es/retos/web2.php
+    # wget --user-agent="Mozilla/5.0 (compatible; U; InfiNet 0.1; Haiku) AppleWebKit/528+ (KHTML, like Gecko) WebPositive/528+ Safari/528+" http://retos.ciberseg.uah.es/retos/web2.php
 
 This time we are able to get the flag:
 
-   $ cat web2.php 
+   # cat web2.php 
    <html>
    flag{f1e19dad9c749f4baa77c2675b68027e}</html>
 

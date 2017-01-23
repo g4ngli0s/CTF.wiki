@@ -1,9 +1,9 @@
-### ===================================================================================================
+### ==================================================
 ### Alienaudio write-up
 ### CTF: 3DSCTF 2016
 ### URL: https://3dsctf.win/
 ### CAT: stego
-### ===================================================================================================
+### ==================================================
 
 In this stego challenge, a tar compressed file is provided. Once decompressed, we get an mp3 file sampled at 44.1 kHz with a rate of 192 kbps and 2 channels (joint stereo):
 

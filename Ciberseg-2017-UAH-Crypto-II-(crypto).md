@@ -169,7 +169,7 @@ a522c8bf85a95c066bb2a8a85309c5c431652342:flag{
 
 ## (4) RAINBOW TABLES ATTACK TO THE THIRD HASH
 
-The last character of the last password must be '}' in order to accomplish with the flag format. We don't know if there are more characters, but it is worth to try a Rainbow Tables attack considering the case of only a '}'. Using this online tool:
+The last character of the last password must be '}' in order to accomplish with the flag format. We don't know whether there are more characters or not, but it is worth trying a Rainbow Tables attack considering the case of only a '}'. Using this online tool:
 
 https://hashkiller.co.uk/md5-decrypter.aspx
 

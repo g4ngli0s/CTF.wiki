@@ -81,7 +81,7 @@ We will use 'mimikatz' as a 'volatility' plugin to crack the hashes. The procedu
     # cd plugins 
     # wget https://raw.githubusercontent.com/dfirfpi/hotoloti/master/volatility/mimikatz.py
     # pip install construct
-   # apt-get install python-crypto
+    # apt-get install python-crypto
 
 Checking whether the plugin is operative:
 

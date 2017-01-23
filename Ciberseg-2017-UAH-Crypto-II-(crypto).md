@@ -1,5 +1,5 @@
 ### ==================================================
-### Crypto II (20pts) -> Resuelto
+### Crypto II (20pts) write-up
 ### CTF: CIBERSEG 2017
 ### URL: https://ciberseg.uah.es/ctf.html
 ### CAT: crypto

@@ -158,7 +158,7 @@ We take advantage of the fact that we know that all flags start with the string 
     Estimated.: --:--:--:--
     
     Started: Sat Jan 21 12:43:14 2017
-   Stopped: Sat Jan 21 12:43:14 2017
+    Stopped: Sat Jan 21 12:43:14 2017
 
 Results:
 

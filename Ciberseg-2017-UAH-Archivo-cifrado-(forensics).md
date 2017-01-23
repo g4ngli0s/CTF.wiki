@@ -1,9 +1,9 @@
-===================================================================================================
-Archivo Cifrado (200pts) write-up
-CTF: CIBERSEG 2017
-URL: https://ciberseg.uah.es/ctf.html
-CAT: forensics
-===================================================================================================
+### =================================================
+### Archivo Cifrado (200pts) write-up
+### CTF: CIBERSEG 2017
+### URL: https://ciberseg.uah.es/ctf.html
+### CAT: forensics
+### =================================================
 
 Hemos encontrado un USB con un archivo bastante raro. Antes de extraer el USB hemos tomado una captura de ram por si acaso.
 

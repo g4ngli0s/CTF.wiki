@@ -55,6 +55,7 @@ First step is try to identify the hash type. We can use the 'hash-identifier' to
 
 We get the same result for the 3 hashes.
 
+
 ## (2) BRUTEFORCE ATTACK TO THE SECOND HASH USING HASHCAT
 
 We start a bruteforce attack against the second hash, using the 'hashcat' tool included in Kali and specifying 'SHA1' as hashing algorithm:
@@ -135,6 +136,7 @@ LLLDSDDD
 In the end this approach is too complex and time consuming.
 
 
+
 ## (3) PARTIAL KNOWN PLAINTEXT ATTACK TO THE FIRST HASH
 
 We take advantage of the fact that we know that all flags start with the string 'flag{' to attack the first hash:
@@ -165,7 +167,7 @@ Results:
 a522c8bf85a95c066bb2a8a85309c5c431652342:flag{
 
 
-(4) RAINBOW TABLES ATTACK TO THE THIRD HASH
+## (4) RAINBOW TABLES ATTACK TO THE THIRD HASH
 
 The last character of the last password must be '}' in order to accomplish with the flag format. We don't know if there are more characters, but it is worth to try a Rainbow Tables attack considering the case of only a '}'. Using this online tool:
 

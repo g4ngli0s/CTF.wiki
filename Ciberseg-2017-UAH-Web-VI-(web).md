@@ -110,7 +110,7 @@ We see that the request includes both fields 'name' and 'title', so the sentence
 
     SELECT title FROM <table> WHERE <name>=name
 
-That is, 'title' seems to be the name of a column and 'name' the row of another column '<name>'. At this point, we have no connaissance of the real names of \<table\> and \<name\>.
+That is, 'title' seems to be the name of a column and 'name' the row of another column '\<name\>'. At this point, we have no connaissance of the real names of \<table\> and \<name\>.
 
 Let's see what happens if we enter an artist not registered in the database:
 

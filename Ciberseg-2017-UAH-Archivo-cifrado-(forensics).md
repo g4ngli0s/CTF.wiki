@@ -1,4 +1,4 @@
-CIBERSEG 2017 - Archivo cifrado
+CIBERSEG 2017 - 'Archivo cifrado' write-up
 https://ctf.ciberseg.uah.es/home
 
 Hemos encontrado un USB con un archivo bastante raro. Antes de extraer el USB hemos tomado una captura de ram por si acaso.
@@ -67,7 +67,7 @@ First step is to try to identify the OS (Profile) of the computer where the RAM 
 Candidates are all Windows 10: Win10x64_1AC738FB, Win10x64, Win10x64_DD08DD42
 
 
-(2) ANALYSIS OF PROCESSES RUNNING IN THE COMPUTER
+## (2) ANALYSIS OF PROCESSES RUNNING IN THE COMPUTER
 
 It may be interesting to see which processes were running in the machine during the snapshot:
 
@@ -103,7 +103,7 @@ It may be interesting to see which processes were running in the machine during 
 No interesting processes have been identified.
 
 
-## (2) TRUECRYTP APPROACH
+## (3) TRUECRYPT APPROACH
 
 The 'MyDocuments' file seems to be an encrypted file, so it is worth to try to see whether 'TrueCrypt' was being used:
 
@@ -122,7 +122,7 @@ We confirm that the TrueCrypt passphrase was cached in memory:
     Found at 0xfffff804b15ebe64 length 19: GetRektTruecrypt7.0
 
 
-## (3) USING TRUECRYPT TO DECRYPT THE FILE
+## (4) USING TRUECRYPT TO DECRYPT THE FILE
 
 We install TrueCrypt in a Windows machine to decypher the file:
 

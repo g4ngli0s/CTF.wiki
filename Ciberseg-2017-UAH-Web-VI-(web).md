@@ -44,7 +44,7 @@ REQUEST 1:
     Accept-Language: en-US,en;q=0.5
     Accept-Encoding: gzip, deflate
     Connection: close
-   Cache-Control: max-age=0
+    Cache-Control: max-age=0
 
 RESPONSE 1:
 

@@ -104,8 +104,40 @@ RESPONSE 2:
 
     <li>Dark Side of The Moon</li>
 
+The response shows the names of two discs of Pink Floyd.
+
 We see that the request includes both fields 'name' and 'title', so the sentence build in the backend database should be something like:
 
     SELECT title FROM <database> WHERE <name>=name
 
-That is, 'title' seems to be the name of a column and 'name' the row of another column '<name>'. At this point, we have no connaissance of the real names of <database> and <name>.
+That is, 'title' seems to be the name of a column and 'name' the row of another column '<name>'. At this point, we have no connaissance of the real names of \<database\> and \<name\>.
+
+Let's see what happens if we enter an artist not registered in the database:
+
+REQUEST 3
+
+    GET /lista?name=El+Canto+del+Loco&title=title HTTP/1.1
+    Host: retos.ciberseg.uah.es:81
+    User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:43.0) Gecko/20100101 Firefox/43.0 Iceweasel/43.0.4
+    Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+    Accept-Language: en-US,en;q=0.5
+    Accept-Encoding: gzip, deflate
+    Referer: http://retos.ciberseg.uah.es:81/
+    Connection: close
+
+RESPONSE 3
+
+    HTTP/1.1 200 OK
+    Date: Sun, 22 Jan 2017 10:37:44 GMT
+    Server: Apache/2.4.18 (Ubuntu)
+    X-Powered-By: Phusion Passenger 5.1.1
+    Content-Length: 48
+    Status: 200 OK
+    Connection: close
+    Content-Type: text/html; charset=utf-8
+
+    <h1> Encontrados los siguientes discos: </h1>
+
+As expected, the application doesn't return any disc.
+
+Now we are going to manipulate the parameters send in 'name' and 'title'. In order to do this, we choose the Request#2 in the history of requests in Burp and send it to the 'Repeater' module, were we are able to modify any parameter in the header of the request. This way, we can easily configure the values of 'name' and 'title' for each request.

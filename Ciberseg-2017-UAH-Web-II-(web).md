@@ -31,7 +31,7 @@ http://retos.ciberseg.uah.es/retos/web2.php
 
 The contents of the file are:
 
-   # cat web2.php
+    # cat web2.php
 
    <html>
    No estás entrando desde: <br><img src="https://linuxerofurioso.files.wordpress.com/2015/10/haiku-logo.png"/> <br></html>

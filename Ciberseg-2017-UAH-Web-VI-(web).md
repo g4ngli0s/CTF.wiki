@@ -280,7 +280,7 @@ REQUEST 16 (name) - SQLite
 This time we get a valid RESPONSE, so the DBMS is identified as SQLite.
 
 
-## (2) DATABASE ENUMERATION
+## (3) DATABASE ENUMERATION
 
 Now that we know that the DBMS is SQLite, we can use specific SQLite commands to try to enumerate the database.
 
@@ -369,7 +369,7 @@ RESPONSE 22
 We have dumped the columns of all the tables. At a first glance, we are interested in the table 'Users'.
 
 
-## (3) DATA EXTRACTION
+## (4) DATA EXTRACTION
 
 We will try to extract the data from the table 'Users'. If we send the following request:
 
@@ -422,6 +422,12 @@ RESPONSE 26
 So we finally get the flag:
 
     flag{_congrats_you_have_sql_injection}
+
+## (5) USEFUL REFERENCES
+
+http://pentestmonkey.net/category/cheat-sheet/sql-injection
+
+http://resources.infosecinstitute.com/dumping-a-database-using-sql-injection/#gref
 
 
 

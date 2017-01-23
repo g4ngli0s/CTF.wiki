@@ -1,3 +1,6 @@
+CIBERSEG 2017 - Crypto II
+https://ctf.ciberseg.uah.es/home
+
 Una de hashes en formato password de la UAH:
 
     a522c8bf85a95c066bb2a8a85309c5c431652342
@@ -173,7 +176,7 @@ The last character of the last password must be '}' in order to accomplish with 
 
 https://hashkiller.co.uk/md5-decrypter.aspx
 
-We get that te result is:
+We get that the result is:
 
 c2b7df6201fdd3362399091f0a29550df3505b6a SHA1 : }
 

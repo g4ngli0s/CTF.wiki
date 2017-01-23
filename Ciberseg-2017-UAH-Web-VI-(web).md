@@ -140,7 +140,7 @@ RESPONSE 3
 
 As expected, the application doesn't return any disc.
 
-Now we are going to manipulate the parameters send in 'name' and 'title'. In order to do this, we choose the Request#2 in the history of requests in Burp and send it to the 'Repeater' module, where we are able to modify any parameter in the header of the request. This way, we can easily configure the values of 'name' and 'title' for each request.
+Now we are going to manipulate the parameters sent in 'name' and 'title'. In order to do this, we choose the Request#2 in the history of requests in Burp and send it to the 'Repeater' module, where we are able to modify any parameter in the header of the request. This way, we can easily configure the values of 'name' and 'title' for each request.
 
 I.e. now we configure 'title=pepito'. Although 'title' is a hidden field, we are able to manipulate it with Burp.
 

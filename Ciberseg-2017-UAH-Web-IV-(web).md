@@ -70,5 +70,35 @@ Now we check whether we are able to connect to the CLI of the database and send 
     :1104
 
 
+
 ## (2) DUMPING THE KEYS
+
+The database stores pairs of keys/values. Using the following command we can dump all the keys and store them in a plaintext file 'keys.txt' (there are 1104 keys):
+
+    KEYS *
+
+In order to get the values of the keys, we must use the following command:
+
+    GET <key>
+
+We can take advantage of our file 'keys.txt' in order to build a list of 'GET' commands for all the keys. First, we delete the strings starting by '$':
+
+    # cat keys.txt | grep -v '\$' > keys2.txt
+
+Then, we append a 'GET' at the beginning of each line:
+
+    # sed 's/^/GET /' keys2.txt > comandos.txt
+
+We connect to the server again using 'telnet' and dump the contents of 'comandos.txt' to the CLI. We get the values of the keys and store them in the 'values.txt' file.
+
+Now we look for the flag:
+
+    # cat values.txt | grep flag
+    flag{noauth:(}
+    12flagflag
+
+The flag is:
+
+    flag{noauth:(}
+
 

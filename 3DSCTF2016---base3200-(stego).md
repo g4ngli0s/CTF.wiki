@@ -1,3 +1,10 @@
+### ==================================================
+### Base3200 write-up
+### CTF: 3DSCTF 2016
+### URL: https://3dsctf.win/
+### CAT: stego
+### ==================================================
+
 In this CTF challenge, a file 'base32000.zip' is provided. Once decompressed,
 we get a large text file with no line terminators:
 

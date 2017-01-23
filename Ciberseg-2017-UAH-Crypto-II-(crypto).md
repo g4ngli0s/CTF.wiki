@@ -1,5 +1,9 @@
-CIBERSEG 2017 - Crypto II
-https://ctf.ciberseg.uah.es/home
+### ==================================================
+### Crypto II (20pts) -> Resuelto
+### CTF: CIBERSEG 2017
+### URL: https://ciberseg.uah.es/ctf.html
+### CAT: crypto
+### ==================================================
 
 Una de hashes en formato password de la UAH:
 

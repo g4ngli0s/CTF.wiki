@@ -7,6 +7,8 @@ Una de hashes en formato password de la UAH:
 Para los no alumnos de la UAH:
 El formato de las contraseñas de la UAH es: 3 minúsculas, 1 carácter especial y 4 números.
 
+Nota: el formato de la bandera es 'flag{}'
+
 ***
 
 In this challenge, the following hashed passwords from the UAH are provided:
@@ -17,8 +19,11 @@ In this challenge, the following hashed passwords from the UAH are provided:
 
 Hint: format of the passwords is: 3 lowercase, 1 special character, 4 numbers.
 
+Note: flag format is flag{}
 
 ***
+
+## (1) HASH IDENTIFICATION
 
 First step is try to identify the hash type. We can use the 'hash-identifier' tool, included in Kali:
 
@@ -49,3 +54,36 @@ First step is try to identify the hash type. We can use the 'hash-identifier' to
     /....../
 
 We get the same result for the 3 hashes.
+
+## (2) BRUTEFORCE ATTACK TO THE SECOND HASH USING HASHCAT
+
+We start a bruteforce attack against the second hash, using the 'hashcat' tool included in Kali and specifying 'SHA1' as hashing algorithm:
+
+    # hashcat -m 100 -a3 hashes.txt ?l?l?l?s?d?d?d?d
+    
+    1e230c2310c38677c2d1f9bf358539616f2fd89a:uah#5674
+    
+    Input.Mode: Mask (?l?l?l?s?d?d?d?d) [8]
+    Index.....: 0/1 (segment), 5800080000 (words), 0 (bytes)
+    Recovered.: 1/3 hashes, 0/1 salts
+    Speed/sec.: 14.51M plains, 14.51M words
+    Progress..: 5800080000/5800080000 (100.00%)
+    Running...: 00:00:06:40
+    Estimated.: --:--:--:--
+    
+    Started: Sat Jan 21 01:13:54 2017            
+    Stopped: Sat Jan 21 01:20:35 2017
+
+Parameters used:
+
+-m 100: SHA1 algorithm (see https://hashcat.net/wiki/doku.php?id=example_hashes)
+-a3: bruteforce attack (a mask is specified, so it is a mask attack instead)
+?l?l?l?s?d?d?d?d: mask (see https://hashcat.net/wiki/doku.php?id=mask_attack)
+hashes.txt: file containing the hashes.
+
+Results:
+
+1e230c2310c38677c2d1f9bf358539616f2fd89a:uah#5674
+
+
+

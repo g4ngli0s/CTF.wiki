@@ -1,4 +1,6 @@
-Ciberseg 2017 UAH - 'Web II' write-up https://ciberseg.uah.es/ctf.html
+# Ciberseg 2017 UAH - 'Web II' write-up 
+
+https://ciberseg.uah.es/ctf.html
 
 En este reto hemos hecho una página especial para aquellos que usen un sistema operativo diferente.
 
@@ -44,11 +46,6 @@ Haiku is a Linux distro which includes its own browser called 'WebPositive'. We 
 
 This time we are able to get the flag:
 
-   # cat web2.php 
-   <html>
-   flag{f1e19dad9c749f4baa77c2675b68027e}</html>
-
-
-
-
-
+    # cat web2.php 
+    <html>
+    flag{f1e19dad9c749f4baa77c2675b68027e}</html>

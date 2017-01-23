@@ -27,7 +27,7 @@ We try to download the main file of the site:
 
 http://retos.ciberseg.uah.es/retos/web2.php
 
-   # wget http://retos.ciberseg.uah.es/retos/web2.php
+    # wget http://retos.ciberseg.uah.es/retos/web2.php
 
 The contents of the file are:
 

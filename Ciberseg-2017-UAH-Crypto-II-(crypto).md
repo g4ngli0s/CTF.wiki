@@ -172,7 +172,7 @@ The last character of the last password must be '}' in order to accomplish with 
 
 https://hashkiller.co.uk/md5-decrypter.aspx
 
-We get that the result is:
+We get the following result:
 
 c2b7df6201fdd3362399091f0a29550df3505b6a SHA1 : }
 
